@@ -10,5 +10,5 @@ requests==2.34.2
     # via ksc-tools
 urllib3==2.8.0
     # via requests
-xlsxwriter==3.3.4
+xlsxwriter==3.3.5
     # via ksc-tools
